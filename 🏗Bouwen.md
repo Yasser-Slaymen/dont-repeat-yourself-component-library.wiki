@@ -1,4 +1,5 @@
-Tijdens de bouwfase, heb ik ervoor gekozen om dit component uit te bouwen in Sveltekit. 
+# Tijdens de bouwfase:
+ ## Eerst heb ik ervoor gekozen om dit component uit te bouwen in Sveltekit in individueel repostory. 
 ### Frameworks & Tooling
 * vite
 * HTML
@@ -24,3 +25,4 @@ Tijdens de bouwfase, heb ik ervoor gekozen om dit component uit te bouwen in Sve
   
 </nav>
 ```
+## Ten tweede heb ik de componenten van andere project importeren naar dit project
