@@ -1,5 +1,5 @@
 # Tijdens de bouwfase:
- ## Eerst heb ik ervoor gekozen om dit component uit te bouwen in Sveltekit in individueel repostory. 
+*  ## Eerst heb ik ervoor gekozen om dit component uit te bouwen in Sveltekit in individueel repostory. 
 ### Frameworks & Tooling
 * vite
 * HTML
@@ -25,4 +25,4 @@
   
 </nav>
 ```
-## Ten tweede heb ik de componenten van andere project importeren naar dit project
+* ## Ten tweede heb ik de componenten van andere project importeren naar dit project
