@@ -1,0 +1,2 @@
+Tijdens de testfase heb ik een aantal dingen getest. Denk hierbij aan een Ligthouse performance testt. Hieronder zie je de resultaten van de test.
+![test](https://github.com/Yasser-Slaymen/dont-repeat-yourself-component-building-block/blob/main/wiki/Screenshot%20(83).png)
