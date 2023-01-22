@@ -1,5 +1,5 @@
 # Tijdens de bouwfase:
-*  ## Eerst heb ik ervoor gekozen om dit component uit te bouwen in Sveltekit in individueel repostory. 
+*  ### Eerst heb ik ervoor gekozen om dit component uit te bouwen in Sveltekit in individueel repostory[fdnd--Yasser-lsvelte-library](https://github.com/Yasser-Slaymen/fdnd--Yasser-lsvelte-library). 
 ### Frameworks & Tooling
 * vite
 * HTML
