@@ -7,11 +7,9 @@
 * Sveltekit
 * Illusstrator
 ### for example Code
-```"name": "fdnd--yasser-lsvelte-library",
-	"version": "0.0.1",
-	"lockfileVersion": 2,
-	"requires": true,
-	"packages": {
+```javascript
+  "name": "fdnd--yasser-lsvelte-library",
+	
 
 <nav>
   <section class="logo">
